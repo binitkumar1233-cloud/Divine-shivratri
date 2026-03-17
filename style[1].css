@@ -1,0 +1,114 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:radial-gradient(circle at top,#0b1d3a,#000);
+  color:#fff;
+  text-align:center;
+  overflow-x:hidden;
+}
+
+.stars{
+  position:fixed;
+  inset:0;
+  background:url("https://www.transparenttextures.com/patterns/stardust.png");
+  animation:stars 160s linear infinite;
+  opacity:0.35;
+  z-index:-3;
+}
+
+@keyframes stars{
+  from{background-position:0 0;}
+  to{background-position:12000px 6000px;}
+}
+
+.smoke{
+  position:fixed;
+  inset:0;
+  background:radial-gradient(circle at center,rgba(255,255,255,0.08),transparent 60%);
+  animation:smoke 20s ease-in-out infinite;
+  z-index:-2;
+}
+
+@keyframes smoke{
+  0%,100%{opacity:0.4;}
+  50%{opacity:0.7;}
+}
+
+header{
+  padding:40px 20px;
+}
+
+header h1{
+  font-size:3.2rem;
+  color:gold;
+}
+
+.subtitle{
+  opacity:0.8;
+}
+
+.hero img{
+  width:280px;
+  border-radius:50%;
+  box-shadow:0 0 50px rgba(0,255,255,0.5);
+  animation:float 6s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-18px);}
+}
+
+.mantra{
+  margin-top:20px;
+  font-family:'Great Vibes',cursive;
+  font-size:3.2rem;
+  color:#f5d76e;
+  animation:glow 4s ease-in-out infinite;
+}
+
+@keyframes glow{
+  0%,100%{text-shadow:0 0 15px gold;}
+  50%{text-shadow:0 0 35px cyan;}
+}
+
+.info, .facts{
+  max-width:750px;
+  margin:50px auto;
+  padding:0 20px;
+}
+
+.facts ul{
+  list-style:none;
+  margin-top:20px;
+}
+
+.facts li{
+  margin:10px 0;
+}
+
+button{
+  background:linear-gradient(45deg,gold,orange);
+  border:none;
+  padding:15px 35px;
+  font-size:1.1rem;
+  border-radius:30px;
+  cursor:pointer;
+  transition:transform .3s, box-shadow .3s;
+}
+
+button:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 25px gold;
+}
+
+footer{
+  padding:20px;
+  font-size:.9rem;
+  opacity:.75;
+}
